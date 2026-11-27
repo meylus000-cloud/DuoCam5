@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Extract project
-        run: unzip -q "DuoCam (1).zip" -d extracted
+        run: unzip -q "DuoCam%20(1).zip" -d extracted
 
       - uses: actions/setup-java@v4
         with:
